@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookNest</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="navbar">
+        <h1>BookNest</h1>
+    </div>
+
+    <div class="container">
+        <div class="book-container">
+            <h2>My Days With Baasha</h2>
+            <h5>Suresh Krishhna</h5>
+            <p>“My Days with Baasha: The Rajnikanth Phenomenon” by Suresh Krissna (with Malathi Rangarajan) is a memoir that takes readers behind the scenes of Rajinikanth’s iconic films, especially Baasha, while also revealing the superstar’s professional discipline, humility, humor, and human side. It is both a cinematic diary and a tribute to Rajinikanth’s enduring phenomenon.</p>
+            <button onclick="rem(event)">delete</button>
+        </div>
+    </div>
+
+    <div class="popup-overlay"></div>
+    <div class="popup-box">
+        <h2>Add book</h2>
+        <form>
+            <input type="text" placeholder="Book Title" id="book-title-input">
+            <input type="text" placeholder="Book Author" id="book-author-input">
+            <textarea placeholder="Short Description" id="book-description-input"></textarea>
+            <button id="Add-book">ADD</button>
+            <button id="Cancel-popup">CANCEL</button>
+        </form>
+
+    </div>
+    <button class="add-button" id="add-popup-button">+</button>
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
